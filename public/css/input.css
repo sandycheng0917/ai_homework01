@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rose-primary: #D76B65;
+  --color-rose-dark: #BA5248;
+  --color-rose-light: #E8B0A0;
+  --color-apricot: #E8A25F;
+  --color-sage: #8D926B;
+  --color-cream: #FAFAF8;
+  --color-blush: #FFF8F5;
+  --color-rose-bg: #FEE9E3;
+  --color-text-primary: #2C2A28;
+  --color-text-secondary: #6B6560;
+  --color-text-muted: #9A948E;
+}
+
+body {
+  font-family: 'Noto Sans TC', sans-serif;
+  background-color: var(--color-cream);
+  color: var(--color-text-primary);
+}
